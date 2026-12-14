@@ -1,0 +1,9 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.db-journal
+cfw.session
+.wrangler/
+node_modules/
